@@ -6,6 +6,29 @@
 // A class is a blueprint(design) for creating objects.
 // It defines what properties and actions the object should have.
 
+// Example 1: Class without constructor
+console.log("Example 1: Class without constructor");
+class HelloPrinter {
+  // This method just prints a message
+  sayHello() {
+    console.log("Hello, world!");
+  }
+
+  //This method is to Add two numbers
+  add(a, b) {
+    console.log("Sum:", a + b);
+  }
+}
+// creating object of the class HelloPrinter
+const printer = new HelloPrinter();
+//calling methods from the class
+printer.sayHello();
+printer.add(3, 5);
+
+//*************************************************/
+
+// Example 2: Class with constructor
+console.log("Example 2: Class with constructor");
 class Car {
   // The constructor() function runs when we create a new object from the class.
   constructor(brand, color) {

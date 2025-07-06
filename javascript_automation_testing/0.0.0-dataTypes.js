@@ -37,7 +37,8 @@ console.log(nullValue); // null
 let bigNumber = 12345678901234567890n;
 console.log(typeof bigNumber); // "bigint"
 
-// ✅ Symbol
+// ✅ Symbol ---> symbol is used to make values unique,
+// if we have two same value but we defined it with variable symbol it will be treated as unique values.
 let id = Symbol("id");
 console.log(typeof id); // "symbol"
 
@@ -75,5 +76,5 @@ greet(); // "Hello World"
 // Primitive: number, string, boolean, undefined, null, bigint, symbol
 // Non-Primitive: object, array, function
 
-// Primitive = stored by value, immutable
-// Non-Primitive = stored by reference, mutable
+// Primitive = stored by value, immutable (value can not be modify)
+// Non-Primitive = stored by reference, mutable (value can be modify-->collectio of data can be mutbale)

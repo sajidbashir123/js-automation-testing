@@ -1,16 +1,9 @@
 /*
 🧪 Exercise 1: Animal Class
 ✅ Task:
-
 Animal naam ki class banao.
-
 Constructor mein 2 properties hon: name aur sound.
-
 Ek method banao makeSound() jo console pe likhe:
-
-nginx
-Copy
-Edit
 Dog makes Woof sound
 (Agar name = "Dog" aur sound = "Woof" ho)
  */
@@ -40,11 +33,8 @@ console.log(animalcat.makeSound());
 ✅ Task:
 
 Circle naam ki class banao.
-
 Constructor mein ek property ho: radius.
-
 Do methods banao:
-
 getArea() → area return kare: π * r * r
 
 getCircumference() → circumference return kare: 2 * π * r

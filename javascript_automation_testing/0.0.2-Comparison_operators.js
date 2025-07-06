@@ -18,4 +18,4 @@ let stricty_notequal = 5 !== "5";
 console.log(stricty_notequal);
 
 //further we can check for
-// (>, <, >= ,>=)
+// (>, <, >= ,<=)
