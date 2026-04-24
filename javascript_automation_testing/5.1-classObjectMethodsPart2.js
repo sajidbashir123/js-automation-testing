@@ -1,3 +1,11 @@
+//Naming Convention
+/*
+🎯 Rule:
+Class → PascalCase
+Object → camelCase
+Method → camelCase
+*/
+
 // ====================================
 // 🧪 Example 1: Ek Method Wali Class
 // ====================================
