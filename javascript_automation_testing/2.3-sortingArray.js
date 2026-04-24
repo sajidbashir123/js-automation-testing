@@ -3,21 +3,21 @@
 // 2 - Sorting a number array
 
 console.log("Sorting a string array");
-const fruits = ["banana", "apple", "pomegranate"]; //output>>>>> [ 'apple', 'banana', 'pomegranate' ]
+const fruits = ["banana", "apple", "pomegranate"];
 // 1 - Sorting a string array
 fruits.sort();
-console.log(fruits);
+console.log(fruits); //output>>>>> [ 'apple', 'banana', 'pomegranate' ]
 
 ///////////////////////////////
 /*
 Uppercase letters (like "P") come before
 Lowercase letters (like "a" or "b") */
 
-const fruit = ["banana", "apple", "Pomegranate"]; //output>>>>>>> [ 'Pomegranate', 'apple', 'banana' ]
+const fruit = ["banana", "apple", "Pomegranate"];
 
 // Sorting a string array
 fruit.sort();
-console.log(fruit);
+console.log(fruit); //output>>>>>>> [ 'Pomegranate', 'apple', 'banana' ]
 
 // 2 - Sorting a number array
 console.log("Sorting a number array");

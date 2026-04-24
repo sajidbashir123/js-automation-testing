@@ -34,7 +34,7 @@ for (let i = 0; i < numbers.length; i++) {
   console.log(numbers[i]);
   sum = sum + numbers[i]; //summing all the values of the array
 }
-
+console.log("Sum output");
 console.log(sum); //To add all the output of the array
 
 /***************************************************************/

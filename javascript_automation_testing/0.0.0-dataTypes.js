@@ -77,4 +77,18 @@ greet(); // "Hello World"
 // Non-Primitive: object, array, function
 
 // Primitive = stored by value, immutable (value can not be modify)
-// Non-Primitive = stored by reference, mutable (value can be modify-->collectio of data can be mutbale)
+// Non-Primitive = stored by reference, mutable (value can be modify-->collection of data can be mutbale)
+
+//==================================
+// 📌 Examples
+//==================================
+
+//Real-time example (Immutable):
+// let name = "Sajid";
+// name[0] = "M"; // Trying to change, but it will NOT change
+// console.log(name); // Output: Sajid
+
+//Real-time example (Mutable):
+// let person = { name: "Sajid", age: 25 };
+// person.age = 26; // Value changed successfully
+// console.log(person.age); // Output: 26

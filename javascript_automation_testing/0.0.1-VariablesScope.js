@@ -26,39 +26,33 @@ console.log("******************* var ********************");
 //********************************************************
 
 // Example using var (function-scoped)
-var globalVar = "1-Declared using var at global level";
-
-function testVarScope() {
-  var functionVar = "2-Declared using var inside function";
-  console.log("var-> Inside function");
-  console.log(functionVar); // ✅ Accessible here
-  console.log(globalVar); // ✅ Accessible here
+function testvar() {
+  if (true) {
+    var x = 10;
+  }
+  console.log(x); // 10 → still accessible outside the if block but in function scope
 }
+testvar();
 
-testVarScope();
-
-console.log("Outside function:");
-console.log(globalVar); // ✅ Accessible here
-//console.log(functionVar); //❌ Error: functionVar is not defined outside the function
+//➡️ Explanation:
+//Even though x was declared inside if, it can still be accessed anywhere inside the function.
 
 console.log("******************* Let ********************");
 //********************************************************
 
-// Example using let (block-scoped)
-function testLetScope() {
-  let blockVar = "Declared using let inside block";
-
+// let → Block Scope
+// let is only visible inside the block { } where it is declared.
+// 🔹 Example:
+function testlet() {
   if (true) {
-    let insideIf = "Inside if block";
-    console.log("Let-> Inside function");
-    console.log(insideIf); // ✅ Accessible here
+    let y = 20;
   }
-
-  console.log(blockVar); // ✅ Accessible here
-  // console.log(insideIf);   // ❌ Error: insideIf is not defined outside the block
+  //console.log(y); // ❌ Error → y is not accessible outside the if block
 }
+testlet();
 
-testLetScope();
+// ➡️ Explanation:
+// y was declared inside the { } block, so it cannot be accessed outside the block.
 
 console.log("******************* const ********************");
 //********************************************************
