@@ -1,3 +1,18 @@
+/*
+📌 Definition:
+
+Inheritance means one class (child) gets the properties and methods of another class (parent).
+
+🧠 Purpose:
+
+-Reuse code
+-Avoid duplication
+-Add or change features in the child class
+
+======================================================
+
+*/
+
 // 🧠 Exercise 3: Inheritance – Create a Vehicle and Car Class
 
 // 🔸 Task:

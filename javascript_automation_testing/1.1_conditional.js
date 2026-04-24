@@ -3,6 +3,8 @@
 //========================
 //If the condition true the block {} of the code execute other wise else block {} will execute.
 
+console.log("If Else Statment");
+
 let day = "Friday";
 
 if (day == "Monday") {
@@ -31,12 +33,13 @@ Use the switch statement to select one of many code blocks to be executed.
 
 This is how it works:
 The switch expression is evaluated once.
-The value of the expression is compared with the values of each case.
+Note: The value of the expression is compared with the values of each case (must be same data type check here are string in expresion and after case).
 If there is a match, the associated block of code is executed.
 If there is no match, the default code block is executed.
 */
+console.log("Switch Case");
 
-day = "no day";
+day = "Monday";
 switch (day) {
   case "Monday":
     console.log("Monday: Start of week");

@@ -40,7 +40,7 @@ arrow_function();
 function returntype(a, b) {
   return a + b;
 }
-//console.log(returntype(4, 3));
+console.log("Returntye--->>>>", returntype(4, 3));
 
 //========================
 // A function find max number
@@ -67,9 +67,9 @@ console.log(findMax(7, 7));
 //🔸 Jab return use nahi karna chahiye:
 //❌ 1. Jab sirf kuch show karna ho, result wapas nahi chahiye
 
-function greet(name) {
-  console.log("Hello " + name); // Sirf message dikhana hai
-  // Return ki zarurat nahi
+function greeting(name) {
+  console.log("Hello " + name); // Sirf message dikhana hai // Return ki zarurat nahi
+  console.log(`Hello ${name}`);
 }
 
-greet("Sajid"); // Output: Hello Sajid
+greeting("Sajid"); // Output: Hello Sajid

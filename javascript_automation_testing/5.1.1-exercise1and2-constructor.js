@@ -1,4 +1,12 @@
 /*
+A constructor is a special method in a class that automatically runs when you create an object.
+
+🧠 Purpose:
+To initialize properties (like name, age, roll number, etc.)
+Runs only once per object
+
+====================================
+
 🧪 Exercise 1: Animal Class
 ✅ Task:
 Animal naam ki class banao.
