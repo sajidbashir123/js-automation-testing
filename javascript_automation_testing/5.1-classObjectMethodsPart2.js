@@ -37,6 +37,7 @@ class Calculator {
     return a + b;
   }
 
+  // this is a commit message for branch 5.1-classObjectMethodsPart2
   // ➖ Method: subtract
   subtract(a, b) {
     return a - b;
